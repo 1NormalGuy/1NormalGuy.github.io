@@ -17,7 +17,7 @@ An editorial academic monograph and research folio: warm paper ground, ink-black
 
 ## Signature
 
-A quiet oxblood-red thread connects the top wordmark dot, section index numerals (`01`–`07`), Roman research-interest counters (`i.`–`iii.`), open-to-internship status indicator, publication venue codes, and subtle link underlines. Publications sit on a `112px` left venue/status rail paired with a clean text folio and zero-jump disclosure drawers; paper figures remain omitted from homepage rows at the user's request.
+A quiet oxblood-red thread connects the top wordmark dot, section index numerals (`01`–`07`), Roman research-interest counters (`i.`–`iii.`), open-to-internship status indicator, publication venue codes, and subtle link underlines. Publications sit on a `112px` left venue/status rail paired with a clean text folio, tightly cropped panoramic paper figures with click-to-zoom lightbox, and zero-jump disclosure drawers.
 
 ## Inspiration & Foundations
 
@@ -52,6 +52,7 @@ Headings use `text-wrap: balance`; paragraphs use `text-wrap: pretty` and `max-w
 
 - **Layout**: `max-width: 1160px`, desktop padding `32px`, `224px` sticky profile rail + `80px` gap + `760px` max content column. Internal grids (`news-list`, `publication`, `education-timeline`, `service-list`) share a aligned `112px` left metadata rail + `24px` gap; honors use a 2-column hairline table; stacks cleanly below `1024px` and `768px`.
 - **News plates**: Each News item displays a right-aligned `108×72px` (`3:2`) editorial SVG engraving (`images/news/*.svg`, `88×59px` on mobile, `76×51px` below `400px`) set in the shared warm paper + ink + oxblood palette with `1px rgba(0,0,0,.08)` outline.
+- **Publication figures**: Each publication displays a full-column panoramic paper figure (`border-radius: 6px`, `1px rgba(0,0,0,.08)` inner outline) cropped tightly with zero outer white padding, opening a `<dialog class="figure-lightbox">` modal on click.
 - **Portrait**: `images/lu-big.jpg` in a `168px` circle (`100px` below `576px`), `object-fit: contain`, paper-ring border (`6px #fbfaf7` + `1px #e5dfd6`) + `1px rgba(0,0,0,.08)` inner outline.
 - **Disclosures**: Static HTML keeps native `<details class="publication__details">` for no-JS support; `homepage.js` progressively moves panels into `.publication__drawers` beneath `.publication__resources` so pill positions never shift when toggled, and `Escape` closes the open drawer.
 - **Touch targets & motion**: Minimum `40px` hit targets (`>= 44px` on header, language switcher, and profile links) without overlapping wrapped rows. Press uses `scale(0.96)`; transitions specify exact properties; `@media (prefers-reduced-motion: reduce)` disables animations, transitions, and smooth scrolling.

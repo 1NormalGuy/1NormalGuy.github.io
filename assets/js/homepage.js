@@ -165,8 +165,70 @@
   window.addEventListener('resize', updateScrollState);
   updateScrollState();
 
+  // Click-to-zoom lightbox for publication figures.
+  var lightboxTriggers = document.querySelectorAll('[data-lightbox-src]');
+  var lightbox = null;
+  var lightboxImg = null;
+  var lightboxCaption = null;
+  var lightboxClose = null;
+
+  function renderLightboxLabel() {
+    if (!lightboxClose) return;
+    lightboxClose.textContent = isChinese() ? '关闭 ×' : 'Close ×';
+    lightboxClose.setAttribute('aria-label', isChinese() ? '关闭大图' : 'Close figure');
+  }
+
+  function ensureLightbox() {
+    if (lightbox) return lightbox;
+    lightbox = document.createElement('dialog');
+    lightbox.className = 'figure-lightbox';
+    var bar = document.createElement('div');
+    bar.className = 'figure-lightbox__bar';
+    lightboxCaption = document.createElement('p');
+    lightboxCaption.className = 'figure-lightbox__caption';
+    lightboxClose = document.createElement('button');
+    lightboxClose.type = 'button';
+    lightboxClose.className = 'figure-lightbox__close';
+    renderLightboxLabel();
+    lightboxImg = document.createElement('img');
+    lightboxImg.className = 'figure-lightbox__img';
+    lightboxImg.alt = '';
+    bar.appendChild(lightboxCaption);
+    bar.appendChild(lightboxClose);
+    lightbox.appendChild(bar);
+    lightbox.appendChild(lightboxImg);
+    document.body.appendChild(lightbox);
+
+    lightboxClose.addEventListener('click', function () {
+      lightbox.close();
+    });
+    lightbox.addEventListener('click', function (event) {
+      if (event.target === lightbox) lightbox.close();
+    });
+    return lightbox;
+  }
+
+  lightboxTriggers.forEach(function (trigger) {
+    trigger.addEventListener('click', function () {
+      var src = trigger.getAttribute('data-lightbox-src');
+      if (!src) return;
+      if (!window.HTMLDialogElement || !HTMLDialogElement.prototype.showModal) {
+        window.open(src, '_blank', 'noopener');
+        return;
+      }
+      var dialog = ensureLightbox();
+      var thumb = trigger.querySelector('img');
+      lightboxImg.src = src;
+      lightboxImg.alt = thumb ? thumb.alt : '';
+      lightboxCaption.textContent = trigger.getAttribute('data-lightbox-title') || '';
+      renderLightboxLabel();
+      if (!dialog.open) dialog.showModal();
+    });
+  });
+
   document.addEventListener('homepage:languagechange', function () {
     copyButtons.forEach(renderCopyState);
+    renderLightboxLabel();
     closeNavigation(false);
   });
 

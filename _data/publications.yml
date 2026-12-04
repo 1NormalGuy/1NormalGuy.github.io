@@ -10,12 +10,12 @@
   code_url: "https://github.com/cyChen2003/duopra"
   model_url: "https://huggingface.co/Chechen123/Duopra"
   authors: ["Chiyu Chen", "Pengzhou Cheng", "Yuezhao Ma", "Xiaocheng Li", "Can Liu", "Haonan Hu", "Yao Yao", "Yifei Yang", "Yijie Lu", "Taolei Wang", "Yansi Li", "Muhuan Wu", "Chenglu Sun", "Gongshen Liu", "Zhuosheng Zhang"]
-  image: "/images/publications/duopra-method.png"
-  image_width: 1600
-  image_height: 682
-  image_source: "https://arxiv.org/html/2611.25773v1/fig2_method.png"
-  image_alt_en: "Duopra's three training stages: protocol SFT, full-duplex RL, and projector-only repair of talker conditioning."
-  image_alt_zh: "Duopra 的三阶段训练：协议监督微调、全双工强化学习，以及仅修复投影层的说话器条件对齐。"
+  image: "/images/publications/duopra-overview.png"
+  image_width: 1588
+  image_height: 740
+  image_source: "https://arxiv.org/html/2611.25773v1/fig1_timeline.png"
+  image_alt_en: "Comparison between frontend-backend separation (4 hand-offs) and Duopra's unified full-duplex tool and query interface (0 hand-offs)."
+  image_alt_zh: "前端—后端分离架构（4 次交接）与 Duopra 统一全双工工具及委托接口（0 次交接）的时序对比图。"
   summary_en: "We extend full-duplex voice models from conversational agency to task agency: Duopra learns when and what to request from tools or a backend agent while it keeps talking, raising Pass@1 on Full-Duplex-Bench v3 from 4.7% to 44.7% with the same backend."
   summary_zh: "我们将全双工交互模型从对话能动性拓展至任务能动性：Duopra 在保持自然流式对话的同时学会何时发起并执行工具或后端请求，在相同后端下将 Full-Duplex-Bench v3 的 Pass@1 从 4.7% 提升至 44.7%。"
   tags: [{"en": "Full-duplex agents", "zh": "全双工智能体"}, {"en": "Agentic post-training", "zh": "智能体后训练"}, {"en": "Tool use", "zh": "工具调用"}]
@@ -41,12 +41,12 @@
   year: 2026
   paper_url: "https://arxiv.org/abs/2606.14314"
   authors: ["Xinbei Ma", "Jiyang Qiu", "Yao Yao", "Zheng Wu", "Yijie Lu", "Xiangmou Qu", "Jiaxin Yin", "Xingyu Lou", "Jun Wang", "Weiwen Liu", "Weinan Zhang", "Zhuosheng Zhang", "Hai Zhao"]
-  image: "/images/publications/cpe-framework.png"
-  image_width: 914
-  image_height: 690
-  image_source: "https://arxiv.org/html/2606.14314v1/fig2-v3.1.png"
-  image_alt_en: "CPE framework: agents refine communication policies through rollout, evaluation and prompt evolution."
-  image_alt_zh: "CPE 框架：智能体通过任务执行、评估与提示词演化改进沟通策略。"
+  image: "/images/publications/cpe-overview.png"
+  image_width: 1294
+  image_height: 670
+  image_source: "https://arxiv.org/html/2606.14314v1/fig1_v3.png"
+  image_alt_en: "Overview of CPE communication policy formulation across User-Agent and Planner-Executor settings with text, UI, and hybrid channels."
+  image_alt_zh: "CPE 沟通策略形式化概览：涵盖用户—智能体与规划者—执行者场景下的文本、界面与混合交互通道。"
   summary_en: "We study how proactive agents communicate through text and structured interfaces, then evolve their communication policies through rollout and prompt refinement, without modifying model parameters."
   summary_zh: "我们研究主动式智能体如何通过文本与结构化界面进行沟通，并通过任务执行与提示词优化演化沟通策略，无需修改模型参数。"
   tags: [{"en": "Self-evolution", "zh": "自主演化"}, {"en": "Proactive agents", "zh": "主动式智能体"}, {"en": "Communication", "zh": "沟通策略"}]
@@ -73,8 +73,8 @@
   paper_url: "https://arxiv.org/abs/2505.14289"
   authors: ["Yijie Lu", "Manman Zhao", "Tianjie Ju", "Zihe Yan", "Xinbei Ma", "Yuan Guo", "Daizong Ding", "Gongshen Liu", "Zhuosheng Zhang"]
   image: "/images/publications/eva-framework.png"
-  image_width: 2522
-  image_height: 1049
+  image_width: 2395
+  image_height: 1024
   image_source: "https://arxiv.org/html/2505.14289v2/framework_overview.png"
   image_alt_en: "EVA discovery and deployment framework for evolving semantic injection attacks against GUI agents."
   image_alt_zh: "EVA 的发现与部署流程，用于演化针对 GUI 智能体的语义注入攻击。"
