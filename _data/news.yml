@@ -3,6 +3,10 @@
 - date: "2026-11"
   date_en: "Nov 2026"
   date_zh: "2026 年 11 月"
+  image: "/images/news/duopra.svg"
+  image_url: "https://arxiv.org/abs/2611.25773"
+  image_alt_en: "Editorial engraving showing full-duplex voice tracks triggering a backend tool call."
+  image_alt_zh: "专刊版画插图：全双工语音流触发后端工具调用。"
   text_en: >-
     Released our preprint <a href="https://arxiv.org/abs/2611.25773"><strong>Duopra</strong></a> on arXiv, extending full-duplex voice interaction models from conversational control to task execution.
   text_zh: >-
@@ -20,6 +24,10 @@
 - date: "2026-10"
   date_en: "Oct 2026"
   date_zh: "2026 年 10 月"
+  image: "/images/news/rea.svg"
+  image_url: "https://github.com/morluto/rea"
+  image_alt_en: "Editorial engraving showing binary slices decompiled through a lens into a control-flow graph."
+  image_alt_zh: "专刊版画插图：二进制代码片段经解析透镜转化为控制流图。"
   text_en: >-
     Became a <strong>core contributor and maintainer</strong> of <a href="https://github.com/morluto/rea"><strong>REA</strong></a>, an open-source project for reverse engineering with AI agents.
   text_zh: >-
@@ -34,6 +42,10 @@
 - date: "2026-10"
   date_en: "Oct 2026"
   date_zh: "2026 年 10 月"
+  image: "/images/news/nvidia-suzhou.svg"
+  image_url: "https://www.nvidia.cn/developer-day/"
+  image_alt_en: "Editorial engraving pairing Suzhou pitched gables and moon gate with compute bus traces."
+  image_alt_zh: "专刊版画插图：苏州粉墙黛瓦坡屋顶与算力总线轨迹。"
   text_en: >-
     Invited to attend <a href="https://www.nvidia.cn/developer-day/"><strong>NVIDIA China Developer Day</strong></a> in Suzhou, Jiangsu. Looking forward to meeting you in Suzhou!
   text_zh: >-
@@ -41,6 +53,10 @@
 - date: "2026-10"
   date_en: "Oct 2026"
   date_zh: "2026 年 10 月"
+  image: "/images/news/zhejiang-hangzhou.svg"
+  image_url: "https://zcps.rlsbt.zj.gov.cn/028/client/page6/table274.jsp?column1=8ad50053a05dbc2d01a06a7fb80464b8&t=1788480000051"
+  image_alt_en: "Editorial engraving showing West Lake Three Pools stone lantern beside an AI research graph."
+  image_alt_zh: "专刊版画插图：杭州西湖三潭印月石灯与智能体研究图谱。"
   text_en: >-
     Invited to an <a href="https://zcps.rlsbt.zj.gov.cn/028/client/page6/table274.jsp?column1=8ad50053a05dbc2d01a06a7fb80464b8&amp;t=1788480000051"><strong>AI-focused doctoral exchange program in Zhejiang</strong></a>, with activities in Hangzhou. Looking forward to meeting you in Hangzhou!
   text_zh: >-
@@ -48,6 +64,10 @@
 - date: "2026-09"
   date_en: "Sep 2026"
   date_zh: "2026 年 9 月"
+  image: "/images/news/mlnlp-tips.svg"
+  image_url: "https://github.com/MLNLP-World/Paper-Writing-Tips"
+  image_alt_en: "Editorial engraving of a two-column academic manuscript inspected under a proofreader's loupe."
+  image_alt_zh: "专刊版画插图：双栏学术手稿与审校放大镜。"
   text_en: >-
     Became a <strong>core contributor and maintainer</strong> of <a href="https://github.com/MLNLP-World/Paper-Writing-Tips"><strong>MLNLP-World / Paper-Writing-Tips</strong></a>, helping automate pre-submission paper checks.
   text_zh: >-
@@ -63,6 +83,10 @@
 - date: "2026-08"
   date_en: "Aug 2026"
   date_zh: "2026 年 8 月"
+  image: "/images/news/emnlp-budapest.svg"
+  image_url: "https://arxiv.org/abs/2606.14314"
+  image_alt_en: "Editorial engraving combining Budapest Parliament dome, Chain Bridge, and a policy-evolution loop."
+  image_alt_zh: "专刊版画插图：布达佩斯国会穹顶、链子桥与策略演化环路。"
   text_en: >-
     Our paper <a href="https://arxiv.org/abs/2606.14314"><strong>Communication Policy Evolution (CPE)</strong></a> has been accepted to <strong>EMNLP 2026</strong>. See you in Budapest!
   text_zh: >-
@@ -70,6 +94,10 @@
 - date: "2026-04"
   date_en: "Apr 2026"
   date_zh: "2026 年 4 月"
+  image: "/images/news/acl-sandiego.svg"
+  image_url: "https://arxiv.org/abs/2505.14289"
+  image_alt_en: "Editorial engraving showing a GUI window, semantic adversary cue, and the San Diego-Coronado Bridge."
+  image_alt_zh: "专刊版画插图：GUI 窗口、语义对抗线索与圣迭戈科罗纳多大桥。"
   text_en: >-
     Our paper <a href="https://arxiv.org/abs/2505.14289"><strong>EVA</strong></a> has been accepted to <strong>ACL 2026</strong>. See you in San Diego!
   text_zh: >-

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" width="180" height="120" fill="none">
+  <rect width="180" height="120" fill="#f6f2eb"/>
+  <rect x="7.5" y="7.5" width="165" height="105" rx="1.5" stroke="#dfd7ca" stroke-width="0.8"/>
+  <g stroke="#cfc6b8" stroke-width="0.75">
+    <path d="M12 16V12H16"/>
+    <path d="M164 12H168V16"/>
+    <path d="M12 104V108H16"/>
+    <path d="M164 108H168V104"/>
+  </g>
+  <!-- Layered West Lake distant hills -->
+  <path d="M22 76C40 58 64 56 84 68C104 52 132 50 158 76" fill="#ebe4d8" fill-opacity="0.65" stroke="#c8bfb0" stroke-width="0.9" stroke-linecap="round"/>
+  <path d="M22 76C54 66 86 62 120 71C136 66 148 67 158 76" stroke="#b9b0a4" stroke-width="0.85" stroke-linecap="round"/>
+  <!-- Three Pools Mirroring the Moon (三潭印月) lantern elevation -->
+  <line x1="58" y1="24" x2="58" y2="30" stroke="#1d1b1a" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M51 35C54 30 62 30 65 35H51Z" fill="#fbfaf7" stroke="#1d1b1a" stroke-width="1.15" stroke-linejoin="round"/>
+  <path d="M45 43C50 38 66 38 71 43H45Z" fill="#fbfaf7" stroke="#1d1b1a" stroke-width="1.2" stroke-linejoin="round"/>
+  <!-- Lantern sphere & warm oxblood core -->
+  <circle cx="58" cy="54" r="9.5" fill="#fbfaf7" stroke="#1d1b1a" stroke-width="1.25"/>
+  <circle cx="58" cy="54" r="3.6" fill="#8c1d2e" fill-opacity="0.22" stroke="#8c1d2e" stroke-width="1.1"/>
+  <!-- Stone pedestal -->
+  <path d="M49 64H67L64 70H52L49 64Z" fill="#ebe4d8" stroke="#1d1b1a" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M51 70H65L68 77H48L51 70Z" fill="#fbfaf7" stroke="#1d1b1a" stroke-width="1.15" stroke-linejoin="round"/>
+  <!-- Lake horizon & ripples -->
+  <line x1="22" y1="77" x2="158" y2="77" stroke="#1d1b1a" stroke-width="1.15" stroke-linecap="round"/>
+  <g stroke="#c8bfb0" stroke-width="0.9" stroke-linecap="round">
+    <line x1="34" y1="84" x2="82" y2="84"/>
+    <line x1="94" y1="84" x2="146" y2="84"/>
+    <line x1="42" y1="91" x2="74" y2="91"/>
+    <line x1="88" y1="91" x2="132" y2="91"/>
+    <line x1="50" y1="98" x2="112" y2="98"/>
+  </g>
+  <!-- Right sky: AI research network constellation -->
+  <g stroke="#3b3735" stroke-width="0.9">
+    <line x1="106" y1="30" x2="128" y2="41"/>
+    <line x1="146" y1="27" x2="128" y2="41"/>
+    <line x1="128" y1="41" x2="104" y2="52"/>
+    <line x1="128" y1="41" x2="149" y2="49"/>
+    <line x1="104" y1="52" x2="131" y2="59"/>
+    <line x1="149" y1="49" x2="131" y2="59"/>
+  </g>
+  <circle cx="128" cy="41" r="6" fill="#8c1d2e" fill-opacity="0.15"/>
+  <circle cx="128" cy="41" r="2.6" fill="#8c1d2e"/>
+  <g fill="#fbfaf7" stroke="#1d1b1a" stroke-width="1.1">
+    <circle cx="106" cy="30" r="2.2"/>
+    <circle cx="146" cy="27" r="2.2"/>
+    <circle cx="104" cy="52" r="2.2"/>
+    <circle cx="149" cy="49" r="2.2"/>
+    <circle cx="131" cy="59" r="2.2"/>
+  </g>
+</svg>

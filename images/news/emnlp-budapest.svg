@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" width="180" height="120" fill="none">
+  <rect width="180" height="120" fill="#f6f2eb"/>
+  <rect x="7.5" y="7.5" width="165" height="105" rx="1.5" stroke="#dfd7ca" stroke-width="0.8"/>
+  <g stroke="#cfc6b8" stroke-width="0.75">
+    <path d="M12 16V12H16"/>
+    <path d="M164 12H168V16"/>
+    <path d="M12 104V108H16"/>
+    <path d="M164 108H168V104"/>
+  </g>
+  <!-- Budapest Parliament central dome & gothic wings -->
+  <path d="M24 80V66H40V55L44 45L48 55V60H76V55L80 45L84 55V66H100V80" fill="#ebe4d8" stroke="#1d1b1a" stroke-width="1.15" stroke-linejoin="round"/>
+  <!-- Central spire & ribbed dome -->
+  <line x1="62" y1="22" x2="62" y2="33" stroke="#1d1b1a" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M58 36L62 31L66 36" stroke="#1d1b1a" stroke-width="1.15" stroke-linejoin="round"/>
+  <path d="M48 60C48 43 54 36 62 36C70 36 76 43 76 60Z" fill="#fbfaf7" stroke="#1d1b1a" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M56 60C56 45 58 37 62 36M68 60C68 45 66 37 62 36M62 36V60" stroke="#c8bfb0" stroke-width="0.8"/>
+  <g stroke="#635c56" stroke-width="0.85">
+    <line x1="30" y1="71" x2="30" y2="79"/>
+    <line x1="35" y1="71" x2="35" y2="79"/>
+    <line x1="53" y1="68" x2="53" y2="79"/>
+    <line x1="58" y1="68" x2="58" y2="79"/>
+    <line x1="66" y1="68" x2="66" y2="79"/>
+    <line x1="71" y1="68" x2="71" y2="79"/>
+    <line x1="89" y1="71" x2="89" y2="79"/>
+    <line x1="94" y1="71" x2="94" y2="79"/>
+  </g>
+  <!-- Chain Bridge pylon & suspension catenary -->
+  <path d="M126 51H134V80H126V51Z" fill="#fbfaf7" stroke="#1d1b1a" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M128 60C128 57.5 132 57.5 132 60V67H128V60Z" fill="#ebe4d8" stroke="#1d1b1a" stroke-width="0.85"/>
+  <path d="M100 76Q114 66 130 51Q144 67 158 76" stroke="#1d1b1a" stroke-width="1.2" stroke-linecap="round"/>
+  <g stroke="#c8bfb0" stroke-width="0.75">
+    <line x1="112" y1="68" x2="112" y2="80"/>
+    <line x1="120" y1="61" x2="120" y2="80"/>
+    <line x1="140" y1="62" x2="140" y2="80"/>
+    <line x1="148" y1="69" x2="148" y2="80"/>
+  </g>
+  <!-- Danube embankment & river ripples -->
+  <line x1="20" y1="80" x2="160" y2="80" stroke="#1d1b1a" stroke-width="1.2" stroke-linecap="round"/>
+  <g stroke="#c8bfb0" stroke-width="0.9" stroke-linecap="round">
+    <line x1="28" y1="87" x2="88" y2="87"/>
+    <line x1="98" y1="87" x2="152" y2="87"/>
+    <line x1="42" y1="94" x2="136" y2="94"/>
+    <line x1="58" y1="101" x2="118" y2="101"/>
+  </g>
+  <!-- Focal oxblood CPE policy evolution loop in upper-right sky -->
+  <circle cx="130" cy="31" r="10.5" fill="#8c1d2e" fill-opacity="0.11"/>
+  <path d="M122.5 27.5A9 9 0 0 1 138 28.5" stroke="#8c1d2e" stroke-width="1.25" stroke-linecap="round"/>
+  <path d="M136.2 25.2L138.3 28.8L134.5 29.4" stroke="#8c1d2e" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137.5 34.5A9 9 0 0 1 122 33.5" stroke="#8c1d2e" stroke-width="1.25" stroke-linecap="round"/>
+  <path d="M123.8 36.8L121.7 33.2L125.5 32.6" stroke="#8c1d2e" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="130" cy="31" r="2.2" fill="#8c1d2e"/>
+</svg>

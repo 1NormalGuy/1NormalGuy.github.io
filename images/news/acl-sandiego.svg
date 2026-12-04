@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" width="180" height="120" fill="none">
+  <rect width="180" height="120" fill="#f6f2eb"/>
+  <rect x="7.5" y="7.5" width="165" height="105" rx="1.5" stroke="#dfd7ca" stroke-width="0.8"/>
+  <g stroke="#cfc6b8" stroke-width="0.75">
+    <path d="M12 16V12H16"/>
+    <path d="M164 12H168V16"/>
+    <path d="M12 104V108H16"/>
+    <path d="M164 108H168V104"/>
+  </g>
+  <!-- Upper-right Pacific sun & semantic sightlines -->
+  <circle cx="132" cy="40" r="15" fill="#8c1d2e" fill-opacity="0.13" stroke="#8c1d2e" stroke-width="1.2"/>
+  <circle cx="132" cy="40" r="4" fill="#8c1d2e"/>
+  <g stroke="#dfd7ca" stroke-width="0.8" stroke-dasharray="2 2">
+    <line x1="132" y1="20" x2="132" y2="25"/>
+    <line x1="152" y1="40" x2="147" y2="40"/>
+    <line x1="146" y1="26" x2="142.5" y2="29.5"/>
+  </g>
+  <!-- Upper-left GUI agent window wireframe -->
+  <rect x="24" y="22" width="58" height="42" rx="2.5" fill="#fbfaf7" stroke="#1d1b1a" stroke-width="1.2"/>
+  <line x1="24" y1="30" x2="82" y2="30" stroke="#dfd7ca" stroke-width="0.9"/>
+  <circle cx="29.5" cy="26" r="1.1" fill="#1d1b1a"/>
+  <circle cx="33.5" cy="26" r="1.1" fill="#635c56"/>
+  <circle cx="37.5" cy="26" r="1.1" fill="#c8bfb0"/>
+  <rect x="30" y="35" width="22" height="10" rx="1" fill="#ebe4d8" stroke="#c8bfb0" stroke-width="0.8"/>
+  <rect x="56" y="35" width="20" height="10" rx="1" fill="#ebe4d8" stroke="#c8bfb0" stroke-width="0.8"/>
+  <!-- Semantic adversarial cue bar inside GUI -->
+  <rect x="30" y="49" width="46" height="9" rx="1.5" fill="#8c1d2e" fill-opacity="0.15" stroke="#8c1d2e" stroke-width="1.15"/>
+  <line x1="34" y1="53.5" x2="62" y2="53.5" stroke="#8c1d2e" stroke-width="1.1" stroke-linecap="round"/>
+  <!-- Semantic adversary vector ray -->
+  <line x1="117" y1="43" x2="77" y2="53" stroke="#8c1d2e" stroke-width="1.1" stroke-dasharray="2.5 2"/>
+  <circle cx="76" cy="53.5" r="2.2" fill="#8c1d2e"/>
+  <!-- San Diego-Coronado Bridge sweeping curve & ocean piers -->
+  <path d="M20 88Q86 59 160 85" stroke="#1d1b1a" stroke-width="1.35" stroke-linecap="round"/>
+  <path d="M22 92Q86 64 158 89" stroke="#3b3735" stroke-width="0.85" stroke-linecap="round"/>
+  <g stroke="#1d1b1a" stroke-width="1.05" stroke-linecap="round">
+    <line x1="48" y1="79" x2="48" y2="91"/>
+    <line x1="68" y1="74" x2="68" y2="91"/>
+    <line x1="88" y1="73" x2="88" y2="91"/>
+    <line x1="108" y1="74" x2="108" y2="91"/>
+    <line x1="128" y1="78" x2="128" y2="91"/>
+  </g>
+  <!-- Bay waterline & ripples -->
+  <line x1="20" y1="91" x2="160" y2="91" stroke="#1d1b1a" stroke-width="1.1" stroke-linecap="round"/>
+  <g stroke="#c8bfb0" stroke-width="0.9" stroke-linecap="round">
+    <line x1="34" y1="97" x2="90" y2="97"/>
+    <line x1="100" y1="97" x2="144" y2="97"/>
+    <line x1="54" y1="103" x2="122" y2="103"/>
+  </g>
+</svg>

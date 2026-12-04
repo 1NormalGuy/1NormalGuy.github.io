@@ -51,6 +51,7 @@ Headings use `text-wrap: balance`; paragraphs use `text-wrap: pretty` and `max-w
 ## Scales & Interaction (locked)
 
 - **Layout**: `max-width: 1160px`, desktop padding `32px`, `224px` sticky profile rail + `80px` gap + `760px` max content column. Internal grids (`news-list`, `publication`, `education-timeline`, `service-list`) share a aligned `112px` left metadata rail + `24px` gap; honors use a 2-column hairline table; stacks cleanly below `1024px` and `768px`.
+- **News plates**: Each News item displays a right-aligned `108×72px` (`3:2`) editorial SVG engraving (`images/news/*.svg`, `88×59px` on mobile, `76×51px` below `400px`) set in the shared warm paper + ink + oxblood palette with `1px rgba(0,0,0,.08)` outline.
 - **Portrait**: `images/lu-big.jpg` in a `168px` circle (`100px` below `576px`), `object-fit: contain`, paper-ring border (`6px #fbfaf7` + `1px #e5dfd6`) + `1px rgba(0,0,0,.08)` inner outline.
 - **Disclosures**: Static HTML keeps native `<details class="publication__details">` for no-JS support; `homepage.js` progressively moves panels into `.publication__drawers` beneath `.publication__resources` so pill positions never shift when toggled, and `Escape` closes the open drawer.
 - **Touch targets & motion**: Minimum `40px` hit targets (`>= 44px` on header, language switcher, and profile links) without overlapping wrapped rows. Press uses `scale(0.96)`; transitions specify exact properties; `@media (prefers-reduced-motion: reduce)` disables animations, transitions, and smooth scrolling.

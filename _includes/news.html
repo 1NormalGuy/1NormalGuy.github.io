@@ -1,6 +1,6 @@
 <ol class="news-list">
   {% for item in site.data.news %}
-  <li>
+  <li{% if item.image %} class="has-media"{% endif %}>
     <time class="news-date" datetime="{{ item.date }}"><span data-lang="en" lang="en">{{ item.date_en }}</span><span data-lang="zh" lang="zh-CN">{{ item.date_zh }}</span></time>
     <div class="news-content">
       <p data-lang="en" lang="en">{{ item.text_en }}</p>
@@ -12,6 +12,11 @@
       </ul>
       {% endif %}
     </div>
+    {% if item.image %}
+    <a class="news-media" href="{{ item.image_url | default: '#' | escape }}" tabindex="-1">
+      <img src="{{ item.image | relative_url }}" width="108" height="72" loading="lazy" decoding="async" alt="{{ item.image_alt_en }}" data-alt-en="{{ item.image_alt_en }}" data-alt-zh="{{ item.image_alt_zh }}">
+    </a>
+    {% endif %}
   </li>
   {% endfor %}
 </ol>
