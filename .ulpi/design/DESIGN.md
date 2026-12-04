@@ -1,11 +1,11 @@
 ---
 project: Yijie Lu academic homepage
 register: brand
-aesthetic_direction: editorial / magazine
-color_strategy: restrained
+aesthetic_direction: editorial / monograph ("Research Folio")
+color_strategy: restrained warm paper + oxblood accent
 design_system: bespoke
 design_variance: 3
-motion_intensity: 1
+motion_intensity: 2
 visual_density: 6
 ---
 
@@ -13,63 +13,48 @@ visual_density: 6
 
 ## Design Read
 
-A clear research profile, with the information density of an academic directory and the reading rhythm of a short research note.
-
-Every screen must read as the same product if placed side by side.
+An editorial academic monograph and research folio: warm paper ground, ink-black serif display typography, tabular monospace numerals and venue labels, hairline horizontal rules, and one disciplined oxblood accent. Every screen must read as the same product if placed side by side.
 
 ## Signature
 
-A quiet university-red thread connects affiliation links, research terms, and publication venues. Clear titles, author lists and compact resource links establish the publications as the research focus; paper figures are omitted at the user's request. The interface must remain recognizably an academic homepage.
+A quiet oxblood-red thread connects the top wordmark dot, section index numerals (`01`–`07`), Roman research-interest counters (`i.`–`iii.`), open-to-internship status indicator, publication venue codes, and subtle link underlines. Publications sit on a `112px` left venue/status rail paired with a clean text folio and zero-jump disclosure drawers; paper figures remain omitted from homepage rows at the user's request.
 
-## Inspiration
+## Inspiration & Foundations
 
-- https://aaronliu0702.github.io/: take the sticky profile rail, open white layout, concise research bullets, publication figure/metadata pairing, venue badges, and compact paper links. Reference measures: Trebuchet MS, 15px body, 21px headings, approximately 190px sidebar, unboxed publication rows with separators. Reject the photo carousel, multi-colored affiliation chips, oversized shadows, external statistics badges, and duplicated Homepage/About navigation. Only use Yijie's own photo, facts, and paper figures.
-- Existing Yijie Lu homepage: preserve the bilingual content, academic identity, Shanghai Jiao Tong University affiliation, advisor, research directions, educational history, and recorded honors/services. Use its existing Jekyll stack.
-- Synthesis: the reference's publication hierarchy and profile organization, with a quieter university-red accent, larger reading type, progressive abstract disclosure, and a complete Chinese version.
+- **Research Folio editorial craft**: Sticky 224px researcher profile rail, frosted warm-paper masthead with scroll-spy hairline, generous 88px section cadence, `Newsreader` variable serif display paired with system UI sans and crisp tabular monospace metadata.
+- **Existing Yijie Lu homepage**: Preserves the Jekyll/Liquid/Sass stack, full bilingual content (`en` / `zh-CN`), SJTU affiliation, advisor, three research directions, live News/GitHub stars, Duopra/CPE/EVA publications, Internships, Education, Honors, Service, and page-view counter. Only verified facts, portrait (`images/lu-big.jpg`), and links are published.
 
 ## Color (locked)
 
-| Role | OKLCH | Hex | Use |
-| --- | --- | --- | --- |
-| background / elevated | 1.000 0.000 0 | #ffffff | Page and controls |
-| surface | 0.981 0.002 345.2 | #faf8f9 | Quiet hover/supplementary surfaces |
-| text | 0.273 0.008 317.7 | #29262a | Main text and headings |
-| muted / subtle | 0.503 0.017 322.4 | #69616a | Metadata and dates |
-| accent / info | 0.462 0.152 16.2 | #9b263a | Links, focus, venue labels |
-| accent-soft | 0.969 0.011 3.5 | #fcf2f4 | Affiliation and selected language background |
-| border | 0.916 0.009 349.3 | #e8e1e4 | Separators only |
-| success / warning / danger | Use text + explicit labels | See text/accent above | Copy confirmation/errors require readable words; no extra decorative status colors |
-
-Contrast on white: text 14.95:1, muted 5.97:1, accent 7.69:1. Accent on accent-soft 7.01:1; text on surface 14.14:1. White on accent 7.69:1. Focus uses accent. Border alone cannot communicate control state.
-
-Visual distribution: predominantly white, dark/tinted text and secondary surfaces, restrained red links and status labels. No gradients or dark-mode toggle in this change.
+| Role | Hex | Use |
+| --- | --- | --- |
+| paper (background) | `#fbfaf7` | Page ground, translucent masthead (`rgba(#fbfaf7, .82)`), inverted pill text |
+| surface (drawer) | `#f3efe9` | Expanded Abstract / BibTeX disclosure drawers, inline code chips |
+| ink | `#1d1b1a` | Primary text, headings, solid pill hover/open fill |
+| ink-2 | `#3b3735` | Body paragraphs, news prose, secondary controls |
+| muted | `#635c56` | Dates, co-authors, descriptions, inactive language toggle (`>6:1` on paper) |
+| faint | `#a39b93` | Micro glyphs, external arrows, dividers (`::before` metadata accents only) |
+| accent | `#8c1d2e` | Section numerals, venue labels, active underlines, focus rings, link underlines |
+| accent-soft | `#f5ebe8` | Reserved subtle accent tint |
+| rule / rule-strong | `#e5dfd6` / `#cfc7bc` | Hairline rules and pill outlines |
 
 ## Type (locked)
 
-| Role | Family | Size/line-height | Use |
+| Role | Family | Size / line-height | Use |
 | --- | --- | --- | --- |
-| display | Trebuchet MS, PingFang SC, Microsoft YaHei, sans-serif | 24px/1.3, 700 | Profile name and section headings |
-| body | Same family | 16px/1.7, 400/700 | Introduction and readable paper text |
-| metadata | Same family | 14px/1.55 | Authors, affiliations, links, dates |
-| utility | Menlo, Consolas, monospace | 12px/1.6 | BibTeX only |
+| display | `Newsreader` (self-hosted woff2, Latin + Latin-Ext), `Iowan Old Style`, `Noto Serif SC`, `Source Han Serif SC`, `Songti SC`, serif | `32px/1.1` (`h1`), `30px/1.2` (`h2`), `22px/1.3` (`h3`) | Name, numbered section titles, paper titles, English lead bio (`21px`), motto (`20.5px`) |
+| body | `-apple-system, BlinkMacSystemFont, Inter, PingFang SC, Microsoft YaHei, sans-serif` | `16px/1.7` (`17px/1.85` for `zh-CN` lead bio) | Body copy, research descriptions, news, controls; Chinese headings use weight `600` |
+| mono | `SF Mono, ui-monospace, JetBrains Mono, Menlo, Consolas, monospace` | `11px`–`12.5px` | Section indices (`01`), dates, venue codes, BibTeX, traffic counters |
 
-One family in multiple weights is the chosen contrast system. Trebuchet preserves the reference's familiar academic tone rather than importing a new generic font. Headings use balanced wrapping; body text uses pretty wrapping and approximately 65–75ch where practical. Do not fetch fonts remotely.
+Headings use `text-wrap: balance`; paragraphs use `text-wrap: pretty` and `max-width: 66ch`. Do not fetch fonts remotely.
 
-## Scales (locked)
+## Scales & Interaction (locked)
 
-- Spacing: 0, 2, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80px.
-- Radius: 4px small labels, 8px controls, 12px image frames, full for the portrait.
-- Layout: max-width 1160px, desktop padding 24px, profile rail 208px, column gap 56px. Main content uses remaining width. Publications are full-width text rows without an illustration column. News uses a narrow month column and a flexible text column, stacking on small screens. The whole page stacks below 1024px.
-- Portrait: use the user-provided square `images/lu-big.jpg` (2000 x 2000); 176px square on desktop/tablet and 120px square below 576px, circular white frame. Fit the entire portrait proportionally with `object-fit: contain` and centered positioning, retaining hair, shoulders and white space instead of enlarging the face. On small phones the portrait and identity stay side by side, with wrapping contact links below both.
-- Touch controls: at least 44px height/width, language buttons 48px height; visible focus ring 2px with 2px offset.
-- Z layers: normal 0, navigation dropdown 20, masthead 30.
-- Motion: 150ms ease-out for color/background/opacity, scale 0.96 on button press. No page-load choreography. Reduced motion disables transitions and smooth scrolling.
-- Shadow: none on content rows; optional 0 1px 3px rgba(0,0,0,.08) on selected language control. Images have 1px rgba(0,0,0,.1) outline.
+- **Layout**: `max-width: 1160px`, desktop padding `32px`, `224px` sticky profile rail + `80px` gap + `760px` max content column. Internal grids (`news-list`, `publication`, `education-timeline`, `service-list`) share a aligned `112px` left metadata rail + `24px` gap; honors use a 2-column hairline table; stacks cleanly below `1024px` and `768px`.
+- **Portrait**: `images/lu-big.jpg` in a `168px` circle (`100px` below `576px`), `object-fit: contain`, paper-ring border (`6px #fbfaf7` + `1px #e5dfd6`) + `1px rgba(0,0,0,.08)` inner outline.
+- **Disclosures**: Static HTML keeps native `<details class="publication__details">` for no-JS support; `homepage.js` progressively moves panels into `.publication__drawers` beneath `.publication__resources` so pill positions never shift when toggled, and `Escape` closes the open drawer.
+- **Touch targets & motion**: Minimum `40px` hit targets (`>= 44px` on header, language switcher, and profile links) without overlapping wrapped rows. Press uses `scale(0.96)`; transitions specify exact properties; `@media (prefers-reduced-motion: reduce)` disables animations, transitions, and smooth scrolling.
 
-## Voice
+## Voice & Grounding
 
-Plain, collegial, academic. Replace the repeated greeting emojis with a clear About heading and concise bio. Keep section glyphs only if they improve scanning, using the existing Font Awesome icon family for controls. Never add invented accomplishments, rankings, author roles, publications, internship history, or links. Labels: Paper / 论文; Abstract / 摘要; BibTeX; Copy / 复制; Copied / 已复制; Contact / 联系我.
-
-## Cross-session consistency
-
-Read this file first before later changes. The exact palette, one type family, open row layout, and bilateral language treatment remain the consistency source of truth.
+Plain, collegial, academic. Never invent accomplishments, rankings, author roles, venues, or URLs. Verified labels: `Paper / 论文`, `Project / 主页`, `Code / 代码`, `Models / 模型`, `Abstract / 摘要`, `BibTeX`, `Copy / 复制`, `Copied / 已复制`, `Contact / 联系我`.

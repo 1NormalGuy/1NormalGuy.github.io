@@ -1,5 +1,22 @@
 # Month labels and invitations are supplied by Yijie Lu. Keep the two October invitations in their relative order.
 # Acceptance news months follow the conferences' published notification schedules.
+- date: "2026-11"
+  date_en: "Nov 2026"
+  date_zh: "2026 年 11 月"
+  text_en: >-
+    Released our preprint <a href="https://arxiv.org/abs/2611.25773"><strong>Duopra</strong></a> on arXiv, extending full-duplex voice interaction models from conversational control to task execution.
+  text_zh: >-
+    新预印本 <a href="https://arxiv.org/abs/2611.25773"><strong>Duopra</strong></a> 已发布于 arXiv，将全双工语音交互模型从对话控制拓展至任务执行。
+  resources:
+    - title_en: "Project Page"
+      title_zh: "项目主页"
+      url: "https://cychen2003.github.io/duopra/"
+    - title_en: "GitHub"
+      title_zh: "开源代码"
+      url: "https://github.com/cyChen2003/duopra"
+    - title_en: "Hugging Face"
+      title_zh: "开源模型"
+      url: "https://huggingface.co/Chechen123/Duopra"
 - date: "2026-10"
   date_en: "Oct 2026"
   date_zh: "2026 年 10 月"

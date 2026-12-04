@@ -78,6 +78,93 @@
     });
   });
 
+  // Progressively enhance publication disclosures into a shared full-width drawer
+  // below the pill bar so opening Abstract or BibTeX never shifts button positions.
+  document.querySelectorAll('.publication').forEach(function (publication, pubIndex) {
+    var resources = publication.querySelector('.publication__resources');
+    if (!resources) return;
+    var items = [];
+    resources.querySelectorAll('.publication__details').forEach(function (details, itemIndex) {
+      var summary = details.querySelector('summary');
+      var panel = details.querySelector('.publication__abstract, .publication__bibtex');
+      if (!summary || !panel) return;
+      items.push({ details: details, summary: summary, panel: panel, id: 'pub-drawer-' + pubIndex + '-' + itemIndex });
+    });
+    if (!items.length) return;
+
+    var drawers = document.createElement('div');
+    drawers.className = 'publication__drawers';
+    resources.insertAdjacentElement('afterend', drawers);
+
+    items.forEach(function (item) {
+      if (!item.panel.id) item.panel.id = item.id;
+      item.summary.setAttribute('aria-controls', item.panel.id);
+      item.summary.setAttribute('aria-expanded', String(item.details.open));
+      item.panel.hidden = !item.details.open;
+      drawers.appendChild(item.panel);
+      item.details.setAttribute('data-enhanced', 'true');
+
+      item.summary.addEventListener('click', function (event) {
+        event.preventDefault();
+        var willOpen = !item.details.open;
+        items.forEach(function (other) {
+          var open = other === item ? willOpen : false;
+          other.details.open = open;
+          other.summary.setAttribute('aria-expanded', String(open));
+          other.panel.hidden = !open;
+        });
+      });
+    });
+
+    publication.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape') return;
+      var activeItem = items.find(function (item) { return item.details.open; });
+      if (!activeItem) return;
+      activeItem.details.open = false;
+      activeItem.summary.setAttribute('aria-expanded', 'false');
+      activeItem.panel.hidden = true;
+      activeItem.summary.focus();
+    });
+  });
+
+  // Hairline under the header once scrolled; mark the section being read.
+  var body = document.body;
+  var spyLinks = {};
+  if (navigation) {
+    navigation.querySelectorAll('a[href*="#"]').forEach(function (link) {
+      spyLinks[decodeURIComponent(link.getAttribute('href').split('#')[1])] = link;
+    });
+  }
+  var spyHeadings = Object.keys(spyLinks)
+    .map(function (id) { return document.getElementById(id); })
+    .filter(Boolean);
+  var ticking = false;
+
+  function updateScrollState() {
+    ticking = false;
+    body.classList.toggle('is-scrolled', window.scrollY > 8);
+    var current = spyHeadings.length ? spyHeadings[0].id : null;
+    spyHeadings.forEach(function (heading) {
+      if (heading.getBoundingClientRect().top < window.innerHeight * 0.4) current = heading.id;
+    });
+    if (spyHeadings.length && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+      current = spyHeadings[spyHeadings.length - 1].id;
+    }
+    Object.keys(spyLinks).forEach(function (id) {
+      if (id === current) spyLinks[id].setAttribute('aria-current', 'true');
+      else spyLinks[id].removeAttribute('aria-current');
+    });
+  }
+
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(updateScrollState);
+    }
+  }, { passive: true });
+  window.addEventListener('resize', updateScrollState);
+  updateScrollState();
+
   document.addEventListener('homepage:languagechange', function () {
     copyButtons.forEach(renderCopyState);
     closeNavigation(false);

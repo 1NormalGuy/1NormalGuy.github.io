@@ -1,4 +1,38 @@
 # Author order and citation years verified against arXiv. Acceptance labels are author-provided.
+- id: "duopra"
+  title: "Duopra: From Full-Duplex Conversation to Full-Duplex Agency"
+  venue: "arXiv 2026"
+  status_en: "Preprint"
+  status_zh: "预印本"
+  year: 2026
+  paper_url: "https://arxiv.org/abs/2611.25773"
+  project_url: "https://cychen2003.github.io/duopra/"
+  code_url: "https://github.com/cyChen2003/duopra"
+  model_url: "https://huggingface.co/Chechen123/Duopra"
+  authors: ["Chiyu Chen", "Pengzhou Cheng", "Yuezhao Ma", "Xiaocheng Li", "Can Liu", "Haonan Hu", "Yao Yao", "Yifei Yang", "Yijie Lu", "Taolei Wang", "Yansi Li", "Muhuan Wu", "Chenglu Sun", "Gongshen Liu", "Zhuosheng Zhang"]
+  image: "/images/publications/duopra-method.png"
+  image_width: 1600
+  image_height: 682
+  image_source: "https://arxiv.org/html/2611.25773v1/fig2_method.png"
+  image_alt_en: "Duopra's three training stages: protocol SFT, full-duplex RL, and projector-only repair of talker conditioning."
+  image_alt_zh: "Duopra 的三阶段训练：协议监督微调、全双工强化学习，以及仅修复投影层的说话器条件对齐。"
+  summary_en: "We extend full-duplex voice models from conversational agency to task agency: Duopra learns when and what to request from tools or a backend agent while it keeps talking, raising Pass@1 on Full-Duplex-Bench v3 from 4.7% to 44.7% with the same backend."
+  summary_zh: "我们将全双工交互模型从对话能动性拓展至任务能动性：Duopra 在保持自然流式对话的同时学会何时发起并执行工具或后端请求，在相同后端下将 Full-Duplex-Bench v3 的 Pass@1 从 4.7% 提升至 44.7%。"
+  tags: [{"en": "Full-duplex agents", "zh": "全双工智能体"}, {"en": "Agentic post-training", "zh": "智能体后训练"}, {"en": "Tool use", "zh": "工具调用"}]
+  abstract_en: |-
+    Full-duplex interaction models exhibit strong conversational agency, enabling natural, low-latency turn-taking, backchannels, and interruptions. However, completing tasks further requires task agency: timely tool invocation and argument revision following user corrections. Frontend-backend agents separate initiation from execution: the frontend decides whether and what to request, while the backend determines how. Execution can be offloaded, but unsent requests cannot be executed, and incomplete ones can misdirect the backend. On Full-Duplex-Bench v3 (FDB v3), most failures of Realtime-Venus-Audio + Harness in our streaming pipeline occur before a domain tool executes. We introduce Duopra, a full-duplex interaction model that learns task execution alongside conversational control. Duopra treats the backend as a tool, accepting a self-contained natural-language request. Direct calls and backend delegation share an action interface and requirements for faithful initiation and correct execution. Its three-stage training combines protocol SFT, full-duplex RL rewarding timely and complete execution, and projector-only repair of talker conditioning after thinker updates. With the same backend, Pass@1 rises from 4.7% to 44.7%; Duopra achieves 47.7% calling tools directly (26.0% after SFT) and 49.3% with a DeepSeek backend. It improves three FDB v1.0 takeover rates over the base model. These results show that task agency can coexist with key conversational agency.
+  abstract_zh: |-
+    全双工交互模型具备很强的对话能动性（conversational agency），能够实现自然、低延迟的话轮转换、反馈应答与打断。然而，完成任务还需要任务能动性（task agency）：及时调用工具，并在用户纠正后修改调用参数。前端—后端式智能体将“发起”与“执行”分离：前端决定是否请求以及请求什么，后端决定如何执行。执行可以交给后端，但未发出的请求无法被执行，不完整的请求还可能误导后端。在 Full-Duplex-Bench v3（FDB v3）上，我们的流式管线中 Realtime-Venus-Audio + Harness 的大部分失败发生在领域工具执行之前。为此，我们提出 Duopra，一个在对话控制之外同时学习任务执行的全双工交互模型。Duopra 将后端视为一种工具，接收自包含的自然语言请求；直接调用工具与委托后端共享同一动作接口，并遵循相同的“忠实发起、正确执行”要求。其三阶段训练包括：协议监督微调（protocol SFT）、奖励及时且完整执行的全双工强化学习，以及在思考器（thinker）更新后仅修复投影层的说话器（talker）条件对齐。在相同后端下，Pass@1 从 4.7% 提升至 44.7%；Duopra 直接调用工具时达到 47.7%（SFT 后为 26.0%），使用 DeepSeek 后端时达到 49.3%。相比基座模型，它还提升了 FDB v1.0 中的三项接管率指标。结果表明，任务能动性可以与关键的对话能动性并存。
+  bibtex: |-
+    @misc{chen2026duopra,
+      title = {Duopra: From Full-Duplex Conversation to Full-Duplex Agency},
+      author = {Chiyu Chen and Pengzhou Cheng and Yuezhao Ma and Xiaocheng Li and Can Liu and Haonan Hu and Yao Yao and Yifei Yang and Yijie Lu and Taolei Wang and Yansi Li and Muhuan Wu and Chenglu Sun and Gongshen Liu and Zhuosheng Zhang},
+      year = {2026},
+      eprint = {2611.25773},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.25773}
+    }
+  metadata_source: "https://arxiv.org/abs/2611.25773"
 - id: "cpe"
   title: "Communication Policy Evolution for Proactive LLM Agents"
   venue: "EMNLP 2026"
